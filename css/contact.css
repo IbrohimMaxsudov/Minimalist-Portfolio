@@ -1,0 +1,269 @@
+@import url('https://fonts.googleapis.com/css2?family=Ibarra+Real+Nova:ital,wght@0,400..700;1,400..700&family=Public+Sans:ital,wght@0,100..900;1,100..900&display=swap');
+
+.ibarra-real-nova{
+  font-family: "Ibarra Real Nova", serif;
+  font-optical-sizing: auto;
+}
+
+.public-sans {
+  font-family: "Public Sans", sans-serif;
+  font-optical-sizing: auto;
+}
+
+a{
+    color: black;
+    text-decoration: none;
+}
+
+ul{
+    list-style-type: none;
+}
+
+*{
+    padding: 0px 0px;
+    margin: auto 0 auto 0;
+}
+
+body{
+    background-color: #e5e5e5e5;
+}
+
+.continer{
+    width: 1440px;
+    margin: 0 auto;
+    padding: 0px 0px;
+    background-color: #FAFAFA;
+}
+
+.oq{
+    width: 1440px;
+    height: 64px;
+}
+
+.navbar{
+    width: 1111px;
+height: 32px;
+margin-left: 165px;
+}
+
+.nav_ul{
+    display: flex;
+    gap: 50px;
+}
+
+.nal_li{
+    font-family: "Public Sans";
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+
+.nal_li_10{
+    margin-left: 670px;
+        font-family: "Public Sans";
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 2px;
+text-transform: uppercase;
+}
+
+.nal_li_1{
+    font-family: "Public Sans";
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: rgba(95, 180, 162, 1);
+}
+
+.oq_1{
+    width: 1440px;
+    height: 110px;
+}
+
+.main_img_line{
+    width: 1110px;
+height: 1px;
+margin-left: 165px;
+}
+
+.main_section{
+    width: 1110px;
+    height: 260px;
+    margin-left: 165px;
+    margin-top: 60px;
+    display: flex;
+    gap: 250px;
+}
+
+.main_section_h1{
+    font-family: Ibarra Real Nova;
+font-weight: 700;
+font-size: 40px;
+line-height: 42px;
+letter-spacing: -0.36px;
+margin-top: 0px;
+}
+
+.main_section_title_p{
+    font-family: Public Sans;
+font-weight: 400;
+font-size: 16px;
+line-height: 30px;
+letter-spacing: 0px;
+color: rgba(51, 50, 61, 1);
+}
+
+.main_section_title_logo_d_f{
+    display: flex;
+    gap: 16px;
+    margin-top: 25px;
+}
+
+.main_img_line_2{
+    width: 1110px;
+height: 1px;
+margin-top: 50px;
+margin-left: 165px;
+}
+
+.main_section_2{
+    width: 1110px;
+height: 426px;
+margin-left: 165px;
+margin-top: 40px;
+display: flex;
+gap: 270.5px;
+}
+
+.main_section_2_h1{
+    font-family: Ibarra Real Nova;
+font-weight: 700;
+font-size: 40px;
+line-height: 42px;
+letter-spacing: -0.36px;
+margin-top: 0px;
+}
+
+.main_section_2_inputs{
+    width: 635px;
+height: 426px;
+}
+
+.main_section_2_inputs_h1_1{
+    font-family: Public Sans;
+font-weight: 700;
+font-size: 13px;
+line-height: 30px;
+letter-spacing: 0px;
+}
+
+.main_section_2_input_1{
+    width: 615px;
+height: 48px;
+border: none;
+background-color: #E6E6E7;
+margin-top: 10px;
+
+font-family: Public Sans;
+font-weight: 400;
+font-size: 13px;
+line-height: 30px;
+letter-spacing: 0px;
+padding-left: 20px;
+}
+
+.main_section_2_inputs_h1_2{
+    font-family: Public Sans;
+font-weight: 700;
+font-size: 13px;
+line-height: 30px;
+letter-spacing: 0px;
+margin-top: 21px;
+}
+
+.main_section_2_input_2{
+    width: 615px;
+height: 48px;
+border: none;
+background-color: #E6E6E7;
+margin-top: 10px;
+
+font-family: Public Sans;
+font-weight: 400;
+font-size: 13px;
+line-height: 30px;
+letter-spacing: 0px;
+padding-left: 20px;
+}
+
+.main_section_2_input_3{
+        width: 615px;
+height: 86px;
+border: none;
+background-color: #E6E6E7;
+margin-top: 10px;
+
+font-family: Public Sans;
+font-weight: 400;
+font-size: 13px;
+line-height: 30px;
+letter-spacing: 0px;
+padding-left: 20px;
+padding-top: 10px;
+}
+
+.main_section_2_input_button{
+    width: 200px;
+height: 48px;
+border: none;
+background-color: rgba(32, 58, 76, 1);
+margin-top: 20.5px;
+
+font-family: Public Sans;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 2px;
+text-align: center;
+text-transform: uppercase;
+color: rgba(255, 255, 255, 1);
+}
+
+.finaly_section{
+    width: 1440px;
+height: 80px;
+margin-top: 100px;
+background-color: rgba(51, 50, 61, 1);
+display: flex;
+}
+
+.nav_ul_2{
+    width: 435px;
+    height: 32px;
+    display: flex;
+    margin-left: 165px;
+    gap: 45px;
+}
+
+.nal_li_3{
+    font-family: Public Sans;
+font-weight: 400;
+font-size: 12px;
+line-height: 100%;
+letter-spacing: 2px;
+text-transform: uppercase;
+color: rgba(255, 255, 255, 1);
+}
+
+.finaly_section_d_f{
+    width: 105px;
+height: 24px;
+display: flex;
+gap: 16px;
+margin-left: 570px;
+}
